@@ -1,0 +1,4 @@
+# All core packages (torch, transformers, peft, vllm) are pre-installed on the organisers' server.
+# Keeping requirements.txt minimal ensures fast, clean offline setup.
+accelerate>=0.34.0
+safetensors>=0.4.5
